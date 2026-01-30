@@ -1,0 +1,2 @@
+# Git Michal Szuba 28129
+Pierwszy commit
