@@ -2,3 +2,4 @@
 Pierwszy commit
 Druga linia
 LINIA KONFLIKTOWA - main
+LINIA KONFLIKTOWA - feature2
